@@ -1,0 +1,77 @@
+        .ajuste-scroll {
+            scroll-margin-top: 80px;
+        }
+
+        #inicio {
+            background-image: url("../Img/inicio.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+        }
+
+        .trajetoria {
+            display: none;
+        }
+
+        #quarta {
+            display: block;
+        }
+
+        #e1:checked~#inicial {
+            display: block;
+        }
+
+        #e2:checked~#segundaria {
+            display: block;
+        }
+
+        #e3:checked~#terceira {
+            display: block;
+        }
+
+        #e1:checked~#quarta,
+        #e2:checked~#quarta,
+        #e3:checked~#quarta {
+            display: none;
+        }
+
+        body,
+        .navbar,
+        .card {
+            transition: background-color .25s ease, color .25s ease;
+        }
+
+        [data-bs-theme="dark"] #inicio {
+            background-image:
+                linear-gradient(rgba(20, 10, 28, .72), rgba(20, 10, 28, .72)),
+                url("../Img/inicio.jpg");
+        }
+
+        [data-bs-theme="dark"] {
+            --bs-body-bg: #140a1c;
+            --bs-tertiary-bg: #1d1029;
+            --bs-secondary-bg-subtle: #2a1840;
+            --bs-border-color: #4a2d63;
+        }
+
+        [data-bs-theme="dark"] #inicio {
+            background-color: #140a1c;
+        }
+
+        [data-bs-theme="dark"] .btn-outline-dark {
+            color: white;
+            border-color: white;
+        }
+
+        [data-bs-theme="dark"] [style*="rgb(55, 29, 70)"] {
+            box-shadow: 4px 4px 4px 6px rgb(112, 62, 145) !important;
+        }
+
+        [data-bs-theme="dark"] [style*="rgb(82, 31, 87)"] {
+            box-shadow: 10px 10px 7px 6px rgb(130, 60, 140) !important;
+        }
+
+        [data-bs-theme="dark"] [style*="rgb(146, 56, 56)"] {
+            box-shadow: 6px 6px 8px 4px rgba(190, 70, 70, .55) !important;
+        }
